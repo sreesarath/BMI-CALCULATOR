@@ -1,0 +1,40 @@
+body{
+    background-color: black;
+}
+.strt{
+    background-color: #f6f0f0;
+    width: 50%;
+    height: 50%;
+    text-align: center;
+    margin-left: 350px;
+    margin-top: 150px;
+}
+.inp{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+}
+#result{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 50px;
+    margin-top: 40px;
+    background-color: rgb(129, 126, 124);
+}
+.spc{
+    margin-left: 40px;
+    background-color: rgb(83, 107, 151);
+}
+.btn{
+    margin-top: 40px;
+    background-color: green;
+    color: white;
+}
+.hdg{
+    color: brown;
+}
+.hdgM{
+    color: rgb(0, 8, 8);
+}
